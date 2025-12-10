@@ -9,7 +9,11 @@ export const Footer = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand Column */}
           <div className="lg:col-span-1">
-            <h3 className="font-serif text-3xl font-bold mb-4">AZAPA</h3>
+            <img 
+              src="/AZAPA_logo.png" 
+              alt="AZAPA Logo" 
+              className="h-10 w-auto mb-4"
+            />
             <p className="font-mono text-sm text-background/70 mb-6 leading-relaxed">
               Premium extra virgin olive oil, crafted with care from the finest Mediterranean olives.
             </p>

@@ -26,8 +26,12 @@ export const Header = () => {
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between h-16 md:h-20">
             {/* Logo */}
-            <Link to="/" className="text-2xl md:text-3xl font-serif font-bold tracking-tight">
-              AZAPA
+            <Link to="/" className="flex items-center">
+              <img 
+                src="/AZAPA_logo.png" 
+                alt="AZAPA Logo" 
+                className="h-16  w-36"
+              />
             </Link>
 
             {/* Desktop Navigation */}
